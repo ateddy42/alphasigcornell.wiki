@@ -115,6 +115,7 @@ If the user group `Secretary` has been configured (see [database setup instructi
 <a name="brothers"/>
 
 Login to the Admin Portal and click the 'Brothers' model. You should see a list of all brothers, as well as some of their information. Click the "Add Brother" button to create a new brother. Enter their first and last name, hometown, major, and year they will graduate. To include a picture, please make sure it is square and not too large. If no picture is included, the following image will be used:
+
 <img src="https://github.com/ateddy42/alphasigcornell/blob/master/main/static/main/img/no_img.jpg" alt="No Image" width="150">
 
 To hide a brother, simply uncheck the "Active" boolean, and they will be hidden from the main page. Sorting by year is an easy way to see who should be marked inactive when they graduate.
