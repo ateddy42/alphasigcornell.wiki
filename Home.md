@@ -13,7 +13,14 @@ The main portion of the website is a sign-in page used during rush week to colle
   * [Viewing Individual Rushes](#viewRush)
   * [Leaving Comments for Rushes](#commentRush)
 * [Using the Rush Portal - Rush Chair](#portalRushChair)
-  * [Viewing Individual Rushes](#
+  * [Changing the Question of the Day](#changeQOTD)
+  * [Activate/Inactivate Rushes](#inactivate)
+  * [Disabling/Enabling Comments for Everyone](#commentAll)
+  * [Disabling/Enabling Comments for Individual Users](#commentUsers)
+  * [Using the Event Feature](#events)
+    * [Disabling/Enabling the Event Feature](#enableEvents)
+    * [Recording an Event for a Rush](#recordEvent)
+  * [Using Mirror Mode for Rush Meetings](#mirror)
 
 ## Using the Rush Website for Sign-ins
 <a name="signins"/>
@@ -82,10 +89,12 @@ If individual users are not contributing useful comments or cannot be trusted wi
 The event feature was created to mark down which events a rush attended. This can only be recorded by someone in the 'Rush Chair' user group, and is intended for the Rush Chair to be able to write notes during Rush Meetings without having to maintain a separate spreadsheet.
 
 #### Disabling/Enabling the Event Feature
+<a name="enableEvents"/>
 
 Log into the Rush Portal and click "View Users", then click the toggle next to "Event feature for rushes". This will enable/disable adding and viewing of events each rush has attended.
 
 #### Recording an Event for a Rush
+<a name="recordEvent"/>
 
 When viewing an individual rush, simply type the name of the event in the text box, then click "Add Event". This will be added to the list of events the rush attended. If necessary, these can be edited in the Admin Portal by the webmaster, but for the most part are not editable.
 
