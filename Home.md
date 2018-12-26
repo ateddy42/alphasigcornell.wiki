@@ -21,6 +21,9 @@ The main portion of the website is a sign-in page used during rush week to colle
     * [Disabling/Enabling the Event Feature](#enableEvents)
     * [Recording an Event for a Rush](#recordEvent)
   * [Using Mirror Mode for Rush Meetings](#mirror)
+* [Using the Admin Portal - Secretary](#admin)
+  * [Adding/Editing Brothers for Main Site](#brothers)
+  * [Adding/Editing Officers for Main Site](#officers)
 
 ## Using the Rush Website for Sign-ins
 <a name="signins"/>
@@ -102,3 +105,21 @@ When viewing an individual rush, simply type the name of the event in the text b
 <a name="mirror"/>
 
 During Rush Meetings, the Rush Chair might want to mirror whatever rush they're looking at so all brothers can see the same information they're looking at. The website is http://alphasigcornell.org/rush/house/, and the mirroring can be enabled/disabled on the main Rush Portal page, or on individual rushes. There is a setting that can be configured (default 600 seconds, i.e. 10 minutes) to stop showing this information to users. If the page times out during a meeting, the Rush Chair can refresh their page to restart the timer.
+
+## Using the Admin Portal - Secretary
+<a name="admin"/>
+
+If the user group `Secretary` has been configured (see [database setup instructions](https://github.com/ateddy42/alphasigcornell#database-users)), users belonging to that group can use the Admin Portal to edit information on the main website. The website for the Admin Portal is http://alphasigcornell.org/admin/.
+
+### Adding/Editing Brothers for Main Site
+<a name="brothers"/>
+
+Login to the Admin Portal and click the 'Brothers' model. You should see a list of all brothers, as well as some of their information. Click the "Add Brother" button to create a new brother. Enter their first and last name, hometown, major, and year they will graduate. To include a picture, please make sure it is square and not too large. If no picture is included, the following image will be used:
+<img src="https://github.com/ateddy42/alphasigcornell/blob/master/main/static/main/img/no_img.jpg" alt="No Image" width="150">
+
+To hide a brother, simply uncheck the "Active" boolean, and they will be hidden from the main page. Sorting by year is an easy way to see who should be marked inactive when they graduate.
+
+### Adding/Editing Officers for Main Site
+<a name="officers"/>
+
+Login to the Admin Portal and click the 'Officers' model. You should see a list of all officers, including the position name, email address, and brother name. Please do not delete these, as they are sorted by ID (not shown on the page). New officers will be shown at the bottom of the list. To hide an officer from the website, uncheck the "Displayed" boolean, and they will no longer appear on the site.
