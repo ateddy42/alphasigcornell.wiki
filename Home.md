@@ -4,9 +4,22 @@ This website was created to showcase the Iota Chapter (Cornell University) of th
 
 The main portion of the website is a sign-in page used during rush week to collect contact information and a photo from prospective new members. The information provided is saved in the database, and the brotherhood can later log in and leave comments for each prospective member. The rush chairman can also control a special page during house meetings so that when they are viewing a specific rush, the page mirrors that info and brothers do not have to log in on their devices to view that rush.
 
+## Table of Contents
+
+* [Using the Rush Website for Sign-ins](#signins)
+  * [Configuring the browser](#browserConfig)
+  * [Registering new sign-ins](#newSignin)
+* [Using the Rush Portal - Brothers](#portalBrothers)
+  * [Viewing Individual Rushes](#viewRush)
+  * [Leaving Comments for Rushes](#commentRush)
+* [Using the Rush Portal - Rush Chair](#portalRushChair)
+  * [Viewing Individual Rushes](#
+
 ## Using the Rush Website for Sign-ins
+<a name="signins"/>
 
 ### Configuring the browser
+<a name="browserConfig"/>
 
 The website uses a plugin to access the computer's webcam. Since the website is hosted on a shared server, there is no SSL certificate, and most browsers block this access. Here is a workaround:
 
@@ -17,6 +30,7 @@ The website uses a plugin to access the computer's webcam. Since the website is 
 5. Restart Chrome, and the webcam should now work
 
 ### Registering new sign-ins
+<a name="newSignin"/>
 
 Navigate to http://alphasigcornell.org/rush/, and you should be greeted with a sign-in sheet. Prospective members should follow the prompts to enter their first and last names, as well as various contact information. The final prompt is the Question of the Day, which can be [configured by the rush chair](#changeQOTD) via the Rush Portal.
 
@@ -28,14 +42,17 @@ Click the camera logo to freeze the camera and upload the picture. The page shou
 Individual brothers can be given user accounts to login to the website and view individual rushes. This enables them to refresh their memory about who they've talked to, and reach out to ones they haven't had a chance to meet yet. The website for this is http://alphasigcornell.org/rush/all/.
 
 ### Viewing Individual Rushes
+<a name="viewRush"/>
 
 Brothers can log in to the Rush Portal and see a list of all active rushes. By clicking on the name, they can view contact information for individuals, as well as photos for each time they've signed in.
 
 ### Leaving Comments for Rushes
+<a name="commentRush"/>
 
 When viewing an individual rush's page, sometimes a text field will appear allowing you to enter a comment for that particular rush. Your name will be displayed along with that comment, and you can edit it at any time. If you do not see this text field, the Rush Chair has either disabled commenting for everyone, or has deemed you irresponsible and disabled commenting for you.
 
 ## Using the Rush Portal - Rush Chair
+<a name="portalRushChair"/>
 
 The Rush Chair has extra permissions when it comes to using the Rush Portal. They can mark sign-ins as inactive which hides them from the list, change the Question of the Day, configure who can leave comments on rushes, etc. The website for this is http://alphasigcornell.org/rush/all/.
 
