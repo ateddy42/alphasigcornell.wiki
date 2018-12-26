@@ -1,0 +1,78 @@
+## Intended Usage
+
+This website was created to showcase the Iota Chapter (Cornell University) of the Alpha Sigma Phi fraternity. It includes a public portion of the site with a history of the chapter and a list of brothers and officers, as well as information on recruitment.
+
+The main portion of the website is a sign-in page used during rush week to collect contact information and a photo from prospective new members. The information provided is saved in the database, and the brotherhood can later log in and leave comments for each prospective member. The rush chairman can also control a special page during house meetings so that when they are viewing a specific rush, the page mirrors that info and brothers do not have to log in on their devices to view that rush.
+
+## Using the Rush Website for Sign-ins
+
+### Configuring the browser
+
+The website uses a plugin to access the computer's webcam. Since the website is hosted on a shared server, there is no SSL certificate, and most browsers block this access. Here is a workaround:
+
+1. Open Chrome
+2. Navigate to chrome://flags/
+3. Search for “Insecure origins treated as secure”
+4. Enter the URL `http://alphasigcornell.org`
+5. Restart Chrome, and the webcam should now work
+
+### Registering new sign-ins
+
+Navigate to http://alphasigcornell.org/rush/, and you should be greeted with a sign-in sheet. Prospective members should follow the prompts to enter their first and last names, as well as various contact information. The final prompt is the Question of the Day, which can be [configured by the rush chair](#changeQOTD) via the Rush Portal.
+
+Click the camera logo to freeze the camera and upload the picture. The page should reload with a message stating whether the sign-in succeeded or encountered an error.
+
+## Using the Rush Portal - Brothers
+<a name="portalBrothers"/>
+
+Individual brothers can be given user accounts to login to the website and view individual rushes. This enables them to refresh their memory about who they've talked to, and reach out to ones they haven't had a chance to meet yet. The website for this is http://alphasigcornell.org/rush/all/.
+
+### Viewing Individual Rushes
+
+Brothers can log in to the Rush Portal and see a list of all active rushes. By clicking on the name, they can view contact information for individuals, as well as photos for each time they've signed in.
+
+### Leaving Comments for Rushes
+
+When viewing an individual rush's page, sometimes a text field will appear allowing you to enter a comment for that particular rush. Your name will be displayed along with that comment, and you can edit it at any time. If you do not see this text field, the Rush Chair has either disabled commenting for everyone, or has deemed you irresponsible and disabled commenting for you.
+
+## Using the Rush Portal - Rush Chair
+
+The Rush Chair has extra permissions when it comes to using the Rush Portal. They can mark sign-ins as inactive which hides them from the list, change the Question of the Day, configure who can leave comments on rushes, etc. The website for this is http://alphasigcornell.org/rush/all/.
+
+### Changing the Question of the Day
+<a name="changeQOTD"/>
+
+To change the Question of the Day, log in to the Rush Portal. You should see a list of all active rushes, as well as a box titled "Rush Chair Settings". Enter a new question in the text field marked "Change Question of the Day", and click `Update` to save. This question will be used for all new sign-ins until it is changed.
+
+### Activate/Inactivate Rushes
+<a name="inactivate"/>
+
+If a rush is no longer interested in the house, or someone created a fake sign-in, you can either click the icon next to the rush name on the main page, or view the individual rush and mark them inactive. You can always bring mark them active again by clicking 'View all rushes' on the main page and following one of the above two steps.
+
+### Disabling/Enabling Comments for Everyone
+<a name="commentAll"/>
+
+Sometimes the comment feature can be distracting and needs to be turned off. To do this, go to the Rush Portal and click "View Users", then click the toggle next to "Comment feature for rushes". This will disable commenting for all users, and hide all existing comments. If the feature is enabled, all existing comments will reappear, and users will again be able to add comments.
+
+### Disabling/Enabling Comments for Individual Users
+<a name="commentUsers"/>
+
+If individual users are not contributing useful comments or cannot be trusted with the feature, you can remove their ability to leave comments. Log in to the Rush Portal and click "View Users", then click the toggle next to their name to remove this ability. They will still be able to see existing comments, but unable to add or change their own.
+
+### Using the Event Feature
+<a name="events"/>
+
+The event feature was created to mark down which events a rush attended. This can only be recorded by someone in the 'Rush Chair' user group, and is intended for the Rush Chair to be able to write notes during Rush Meetings without having to maintain a separate spreadsheet.
+
+#### Disabling/Enabling the Event Feature
+
+Log into the Rush Portal and click "View Users", then click the toggle next to "Event feature for rushes". This will enable/disable adding and viewing of events each rush has attended.
+
+#### Recording an Event for a Rush
+
+When viewing an individual rush, simply type the name of the event in the text box, then click "Add Event". This will be added to the list of events the rush attended. If necessary, these can be edited in the Admin Portal by the webmaster, but for the most part are not editable.
+
+### Using Mirror Mode for Rush Meetings
+<a name="mirror"/>
+
+During Rush Meetings, the Rush Chair might want to mirror whatever rush they're looking at so all brothers can see the same information they're looking at. The website is http://alphasigcornell.org/rush/house/, and the mirroring can be enabled/disabled on the main Rush Portal page, or on individual rushes. There is a setting that can be configured (default 600 seconds, i.e. 10 minutes) to stop showing this information to users. If the page times out during a meeting, the Rush Chair can refresh their page to restart the timer.
